@@ -1,0 +1,4 @@
+MONGO_DB_URI=mongodb://hire_loop_db_user:1z6gcf0GK0JdKa2y@ac-n2xsu5j-shard-00-00.ydoykqe.mongodb.net:27017,ac-n2xsu5j-shard-00-01.ydoykqe.mongodb.net:27017,ac-n2xsu5j-shard-00-02.ydoykqe.mongodb.net:27017/?ssl=true&replicaSet=atlas-13qrcr-shard-0&authSource=admin&appName=Cluster0
+
+
+
